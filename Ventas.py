@@ -1,4 +1,6 @@
 """
+18/12/2025
+
 Problema: Sistema básico de ventas por vendedor
 
 Contexto
